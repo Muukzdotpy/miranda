@@ -1,5 +1,9 @@
 # Miranda
 
-Releases of Miranda, a desktop app for YouTube Music.
+**YouTube Music, beautifully.** A calm, premium desktop player for Windows: seamless DJ transitions, synced lyrics, 30 looks and a mini player.
 
-Download `Miranda.exe` from the latest release and start it. It updates itself: on each start it checks this page for a newer version.
+**Website & tutorial:** https://muukzdotpy.github.io/miranda/
+
+**Download:** [Miranda.exe](https://github.com/Muukzdotpy/miranda/releases/latest/download/Miranda.exe) (Windows 10/11, no installer). It updates itself on each start.
+
+Miranda is an independent project and is not affiliated with YouTube or Google.
