@@ -49,9 +49,13 @@ The [wiki](wiki/Home.md) explains every part: [getting started](wiki/Getting-sta
   YouTube and YouTube Music are trademarks of Google LLC. They are named here only to say what Musicplus works with.
 - Musicplus does not download, record or redistribute music or videos. It only changes how the YouTube Music website looks and plays in your own browser.
 - You need your own YouTube Music access and must follow [YouTube's Terms of Service](https://www.youtube.com/t/terms).
-- [Disclaimer](DISCLAIMER.md) · [Terms of use](TERMS.md) · [Privacy](PRIVACY.md)
+- [Disclaimer](DISCLAIMER.md) · [Terms of use](TERMS.md) · [Privacy](PRIVACY.md) · [License](LICENSE)
 
 ## Feedback
 
 Found a bug or have an idea? [Open an issue](https://github.com/Muukzdotpy/musicplus/issues).
 Please don't post personal data, account details or screenshots of your private library.
+
+---
+
+© 2026 Muukzdotpy. All rights reserved. Musicplus is free to use but not open source: the code, graphics and texts may not be copied, changed or redistributed without permission. See [LICENSE](LICENSE).
