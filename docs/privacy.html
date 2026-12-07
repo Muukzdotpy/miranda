@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musicplus: Privacy</title>
+<link rel="icon" href="favicon.png">
+<style>
+  body { margin: 0; background: #0e0e12; color: #e9e9ee; font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 34px; margin: 0 0 4px; letter-spacing: -.02em; }
+  h2 { font-size: 19px; margin: 34px 0 8px; }
+  p, li { color: #c9c9d2; }
+  .muted { color: #8d8d99; font-size: 14px; }
+  a { color: #ff6b6b; }
+  code { background: #1c1c24; padding: 1px 6px; border-radius: 6px; }
+</style></head>
+<body><main>
+<p class="muted"><a href="./">Musicplus</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="terms.html">Terms of use</a> · <a href="privacy.html">Privacy</a></p>
+<h1>Privacy</h1>
+<p class="muted">Last updated: 7 December 2026</p>
+<p>Musicplus collects nothing about you. There is no Musicplus account, no analytics, no tracking and no advertising.
+The developer never receives what you listen to or anything else about you.</p>
+<h2>What stays on your computer</h2>
+<ul>
+<li><strong>Settings</strong> (look, DJ options, equalizer, Miranda's outfit and so on) are saved in your browser's extension storage.
+  If browser sync is on, your browser syncs them to your own browser account.</li>
+<li><strong>A short listening history</strong> (for "Recently played" and "On repeat") and saved lyrics timings stay in your browser on this computer.
+  You can clear the history in Miranda's panel under Settings.</li>
+<li><strong>The desktop app</strong> keeps its own browser profile in <code>%LOCALAPPDATA%\PocketDJ</code>. Your YouTube Music sign-in lives there, like in any browser.</li>
+</ul>
+<h2>What is sent, and to whom</h2>
+<p>Musicplus runs on <code>music.youtube.com</code> and uses your own YouTube Music session there, as the website itself does.
+To show lyrics and genres it looks up the <strong>title and artist of the song that is playing</strong> on these public services:</p>
+<ul>
+<li><a href="https://lrclib.net">LRCLIB</a> and <a href="https://lyrics.ovh">lyrics.ovh</a>: lyrics</li>
+<li><a href="https://www.apple.com/legal/privacy/">iTunes Search</a>, <a href="https://musicbrainz.org">MusicBrainz</a> and <a href="https://www.wikidata.org">Wikidata</a>: genre and style</li>
+</ul>
+<p>Only the title and artist are sent, with no identifier and nothing about you. These services have their own privacy policies.</p>
+<p>When it starts, the desktop app asks GitHub for the newest version (<code>version.txt</code>) and downloads updates from GitHub.
+GitHub sees this request like any website visit (see <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>).</p>
+<h2>The desktop app and the extension</h2>
+<p>The extension talks to the desktop app on your own computer (<code>127.0.0.1</code>) for the music bar, Miranda on the desktop and the OBS overlay.
+Nothing leaves your computer this way, and web pages cannot connect to it.</p>
+<h2>Support</h2>
+<p>If you support Musicplus through Buy Me a Coffee, that happens on their website under their privacy policy.
+Musicplus never sees payment details.</p>
+<h2>Contact</h2>
+<p>Questions: <a href="https://github.com/Muukzdotpy/musicplus/issues">open an issue</a>.</p>
+<p class="muted">Musicplus is an independent project and is not affiliated with, endorsed by or sponsored by YouTube or Google.</p>
+</main></body></html>
