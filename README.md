@@ -36,6 +36,12 @@ Everything is free. No account, no ads, no tracking.
 2. Start it. It opens YouTube Music in its own window with Musicplus built in.
 3. Sign in to YouTube Music as usual.
 
+Or paste this into PowerShell (saves Musicplus to your desktop and starts it):
+
+```powershell
+iwr https://github.com/Muukzdotpy/musicplus/releases/latest/download/Musicplus.exe -OutFile "$env:USERPROFILE\Desktop\Musicplus.exe"; & "$env:USERPROFILE\Desktop\Musicplus.exe"
+```
+
 Musicplus updates itself each time it starts. More in the [installation guide](wiki/Installation.md).
 
 ## Guide
