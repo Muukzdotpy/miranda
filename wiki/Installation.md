@@ -6,6 +6,12 @@
 2. Put it wherever you like (Desktop, Documents…) and double-click it.
 3. Musicplus opens YouTube Music in its own window, with Musicplus built in. Sign in to YouTube Music as usual.
 
+**Or with one command:** paste this into PowerShell. It saves Musicplus to your desktop and starts it.
+
+```powershell
+iwr https://github.com/Muukzdotpy/musicplus/releases/latest/download/Musicplus.exe -OutFile "$env:USERPROFILE\Desktop\Musicplus.exe"; & "$env:USERPROFILE\Desktop\Musicplus.exe"
+```
+
 **"Windows protected your PC"?** The app is not code-signed yet, so Windows SmartScreen may warn the first time.
 Click **More info → Run anyway**. Only do this with the file from this page.
 
@@ -31,7 +37,7 @@ If the icon ever looks old, unpin it and pin it again.
 
 The Chrome Web Store version is on its way. Until then you can load the extension yourself:
 
-1. Download `Musicplus-extension-x.y.z.zip` from the [latest release](https://github.com/Muukzdotpy/musicplus/releases/latest) and unzip it.
+1. Download [`musicplus-extension.zip`](https://github.com/Muukzdotpy/musicplus/releases/latest/download/musicplus-extension.zip) from the [latest release](https://github.com/Muukzdotpy/musicplus/releases/latest) and unzip it.
 2. Open `chrome://extensions` (or `edge://extensions`, `brave://extensions`), turn on **Developer mode**.
 3. Click **Load unpacked** and pick the unzipped folder.
 4. Open [music.youtube.com](https://music.youtube.com).
