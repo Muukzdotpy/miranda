@@ -151,7 +151,7 @@
 <header id="top"><div class="wrap bar">
   <a class="brand" href="#"><img src="logo.svg" alt="">Musicplus</a>
   <nav class="links"><a href="#features">Features</a><a href="#looks">Looks</a><a href="#tutorial">Tutorial</a><a href="#faq">FAQ</a></nav>
-  <a class="btn pri sm dl" href="https://github.com/Muukzdotpy/miranda/releases/latest/download/Musicplus.exe">Download</a>
+  <a class="btn pri sm dl" href="https://github.com/Muukzdotpy/musicplus/releases/latest/download/Musicplus.exe">Download</a>
 </div></header>
 
 <main>
@@ -161,7 +161,7 @@
   <h1>YouTube Music,<br><span>beautifully.</span></h1>
   <p class="lead">Musicplus turns YouTube Music into a calm, premium desktop player. Songs blend into each other like a DJ set, lyrics follow along, and every corner looks the way you like.</p>
   <div class="cta">
-    <a class="btn pri dl" href="https://github.com/Muukzdotpy/miranda/releases/latest/download/Musicplus.exe">
+    <a class="btn pri dl" href="https://github.com/Muukzdotpy/musicplus/releases/latest/download/Musicplus.exe">
       <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3zm0 13L10.5 19.6v-7.1H3zM11.5 4.3 21 3v8.5h-9.5zm0 15.4L21 21v-8.5h-9.5z"/></svg>
       Download for Windows</a>
     <a class="btn sec" href="#tutorial">How it works</a>
@@ -261,15 +261,15 @@
   <div class="end rv">
     <h2>Press play.</h2>
     <p>One small file. Free. Updates itself.</p>
-    <a class="btn pri dl" href="https://github.com/Muukzdotpy/miranda/releases/latest/download/Musicplus.exe">Download for Windows</a>
-    <div class="fine"><a href="https://github.com/Muukzdotpy/miranda/releases">All versions</a></div>
+    <a class="btn pri dl" href="https://github.com/Muukzdotpy/musicplus/releases/latest/download/Musicplus.exe">Download for Windows</a>
+    <div class="fine"><a href="https://github.com/Muukzdotpy/musicplus/releases">All versions</a></div>
   </div>
 </div></section>
 </main>
 
 <footer class="wrap">
-  <span>Musicplus · <span class="ver">latest version</span></span>
-  <span>Musicplus is an independent project and is not affiliated with YouTube or Google.</span>
+  <span>Musicplus · <span class="ver">latest version</span> · <a href="https://github.com/Muukzdotpy/musicplus#readme">Guide</a> · <a href="disclaimer.html">Disclaimer</a> · <a href="terms.html">Terms</a> · <a href="privacy.html">Privacy</a></span>
+  <span>Musicplus is an independent project and is not affiliated with, endorsed by or sponsored by YouTube or Google. YouTube Music is a trademark of Google LLC.</span>
 </footer>
 
 <script>
@@ -282,7 +282,7 @@
   const wave = document.getElementById('wave');
   for (let i = 0; i < 64; i++) { const b = document.createElement('i'); b.style.animationDelay = (-(i * 97 % 1100)) + 'ms'; b.style.animationDuration = (900 + (i * 53 % 500)) + 'ms'; wave.append(b); }
   // current version from the release page
-  fetch('https://github.com/Muukzdotpy/miranda/releases/latest/download/version.txt').then((r) => r.ok ? r.text() : '').then((v) => {
+  fetch('https://github.com/Muukzdotpy/musicplus/releases/latest/download/version.txt').then((r) => r.ok ? r.text() : '').then((v) => {
     v = (v || '').trim(); if (/^\d+\.\d+\.\d+$/.test(v)) document.querySelectorAll('.ver').forEach((e) => { e.textContent = 'version ' + v; });
   }).catch(() => {});
 </script>
