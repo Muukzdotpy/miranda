@@ -9,10 +9,12 @@ By using Musicplus you agree to them. If you don't agree, please don't use it.
 
 - You may download and use Musicplus for free, for personal and non-commercial use, on as many of your own computers as you like.
 - You may share the official download link.
+- Musicplus is protected by copyright (© 2026 Muukzdotpy, all rights reserved). The details are in the [License](LICENSE).
 
 ## 2. What you may not do
 
 - Sell Musicplus, or offer modified copies of it as your own or under the Musicplus name.
+- Copy, re-upload or redistribute Musicplus or its code, graphics or texts, or reuse them in other software.
 - Use Musicplus to break YouTube's Terms of Service, the law, or the rights of artists and other rights holders
   (for example to download, record or redistribute music or videos).
 - Try to harm other people's computers or accounts with it.
